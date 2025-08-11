@@ -1,0 +1,5 @@
+type: Maqola
+name: Materil1
+desc: Hsjs
+created_at: 2025-08-08 23:27:42
+image: AQAD9f4xG4uIsUh-.jpg
