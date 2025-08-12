@@ -129,7 +129,7 @@ export default function Layout({ children, currentPage, onPageChange }: LayoutPr
 
       {/* Floating Math Elements */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        {[...Array(6)].map((_, i) => (
+        {[...Array(5)].map((_, i) => (
           <motion.div
             key={i}
             className="absolute text-blue-200/30 text-6xl font-bold"

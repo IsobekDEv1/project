@@ -48,7 +48,7 @@ export default function Books() {
       })
       .catch(err => {
         console.error('Kitoblarni yuklashda xato:', err);
-        setError('Kitoblarni yuklashda xatolik yuz berdi');
+        setError('Kitoblar xali mavjud emas');
         setLoading(false);
       });
   }, []);
@@ -128,7 +128,7 @@ export default function Books() {
           Matematik Kitoblar
         </h1>
         <p className="text-gray-600 max-w-2xl mx-auto">
-          AI yordamchi sizning ehtiyojlaringizga mos kitoblarni tavsiya qiladi. Eng yaxshi matematik manbalar!
+          AI yordamchi sizning ehtiyojlaringizga mos kitoblarni tavsiya qiladi. Eng yaxshi matematik manbalar! 
         </p>
       </motion.div>
 
